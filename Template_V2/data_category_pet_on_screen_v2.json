@@ -376,20 +376,20 @@
   "en": "JoJo's Bizarre Adventure"
  },
  {
-  "type": "haikyuu",
+  "type": "fairytail",
   "parent": "anime",
   "icon": "",
   "order": 113,
   "count": 8,
-  "en": "Haikyuu!!"
+  "en": "Fairy Tail"
  },
  {
-  "type": "fairytail",
+  "type": "haikyuu",
   "parent": "anime",
   "icon": "",
   "order": 114,
   "count": 8,
-  "en": "Fairy Tail"
+  "en": "Haikyuu!!"
  },
  {
   "type": "jujutsukaisen",
@@ -464,20 +464,20 @@
   "en": "Chiikawa"
  },
  {
-  "type": "rezero",
+  "type": "puellamagimadokamagica",
   "parent": "anime",
   "icon": "",
   "order": 124,
   "count": 3,
-  "en": "Re:Zero"
+  "en": "Puella Magi Madoka Magica"
  },
  {
-  "type": "puellamagimadokamagica",
+  "type": "rezero",
   "parent": "anime",
   "icon": "",
   "order": 125,
   "count": 3,
-  "en": "Puella Magi Madoka Magica"
+  "en": "Re:Zero"
  },
  {
   "type": "sailormoon",
